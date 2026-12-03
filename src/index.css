@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bs-primary: #0f5132;
+    --bs-primary-dark: #0a3b24;
+    --bs-primary-soft: #e8f5ee;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family:
+      'Inter',
+      'Noto Sans Kannada',
+      'Noto Sans Devanagari',
+      'Noto Sans Tamil',
+      'Noto Sans Telugu',
+      'Noto Sans Malayalam',
+      system-ui,
+      -apple-system,
+      sans-serif;
+  }
+
+  html.large-text-mode {
+    font-size: 18px;
+  }
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes vaaniPulseRing {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(15, 81, 50, 0.45);
+  }
+  70% {
+    transform: scale(1.04);
+    box-shadow: 0 0 0 12px rgba(15, 81, 50, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(15, 81, 50, 0);
+  }
+}
+
+@keyframes micPulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(220, 38, 38, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(220, 38, 38, 0);
+  }
+}
+
+.vaani-orb-listening {
+  animation: vaaniPulseRing 1.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.mic-btn-listening {
+  animation: micPulseRing 1.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}

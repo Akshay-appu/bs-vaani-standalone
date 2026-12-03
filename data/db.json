@@ -1,0 +1,823 @@
+{
+  "account": {
+    "ownerName": "Manjunath Reddy",
+    "businessName": "Bhoomi Shakti Farm & Agro Mart",
+    "role": "farmer",
+    "phone": "98450-12345",
+    "location": "Kolar / Bangarapet, Karnataka",
+    "gstin": "",
+    "upiId": "bhoomishakti@ybl",
+    "upiPayeeName": "Bhoomi Shakti Farm",
+    "phonePeQrDataUrl": "",
+    "qrMode": "uploaded_qr",
+    "defaultAlertLeadHours": 12
+  },
+  "bills": [
+    {
+      "id": "bill-1796318410132",
+      "billNo": "BSV-2026-110",
+      "billType": "Retail Bill",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 5,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 305,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 305,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=305.00&tn=BSV-2026-110%20Suresh%20Fresh%20Mart&cu=INR",
+      "qrModeUsed": "uploaded_qr",
+      "paymentStatus": "Paid via UPI",
+      "paidAt": "2026-12-03T17:20:10.132Z",
+      "createdAt": "2026-12-03T17:20:10.132Z"
+    },
+    {
+      "id": "bill-1796318409233",
+      "billNo": "BSV-2026-109",
+      "billType": "Retail Bill",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 5,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 305,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 305,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=305.00&tn=BSV-2026-109%20Suresh%20Fresh%20Mart&cu=INR",
+      "qrModeUsed": "uploaded_qr",
+      "paymentStatus": "Khata Credit",
+      "createdAt": "2026-12-03T17:20:09.233Z"
+    },
+    {
+      "id": "bill-1796318407905",
+      "billNo": "BSV-2026-108",
+      "billType": "Retail Bill",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 5,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 305,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 305,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=305.00&tn=BSV-2026-108%20Suresh%20Fresh%20Mart&cu=INR",
+      "qrModeUsed": "uploaded_qr",
+      "paymentStatus": "Paid via UPI",
+      "paidAt": "2026-12-03T17:20:07.905Z",
+      "createdAt": "2026-12-03T17:20:07.905Z"
+    },
+    {
+      "id": "bill-1796318406173",
+      "billNo": "BSV-2026-107",
+      "billType": "Retail Bill",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 5,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 305,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 305,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=305.00&tn=BSV-2026-107%20Suresh%20Fresh%20Mart&cu=INR",
+      "qrModeUsed": "uploaded_qr",
+      "paymentStatus": "Khata Credit",
+      "createdAt": "2026-12-03T17:20:06.172Z"
+    },
+    {
+      "id": "bill-1796317459695",
+      "billNo": "BSV-2026-106",
+      "billType": "Retail Bill",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 5,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 305,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 305,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=305.00&tn=BSV-2026-106%20Suresh%20Fresh%20Mart&cu=INR",
+      "qrModeUsed": "dynamic_upi",
+      "paymentStatus": "Khata Credit",
+      "createdAt": "2026-12-03T17:04:19.695Z"
+    },
+    {
+      "id": "bill-1796317404337",
+      "billNo": "BSV-2026-105",
+      "billType": "Retail Bill",
+      "customerName": "ganesh",
+      "customerPhone": "9663570643",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "potato",
+          "quantity": 7,
+          "unit": "Kg",
+          "rate": 50
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 455,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 455,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=455.00&tn=BSV-2026-105%20ganesh&cu=INR",
+      "qrModeUsed": "dynamic_upi",
+      "paymentStatus": "Paid via UPI",
+      "paidAt": "2026-12-03T17:03:24.337Z",
+      "createdAt": "2026-12-03T17:03:24.337Z"
+    },
+    {
+      "id": "bill-1796317358272",
+      "billNo": "BSV-2026-104",
+      "billType": "Retail Bill",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 5,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 305,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 305,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=305.00&tn=BSV-2026-104%20Suresh%20Fresh%20Mart&cu=INR",
+      "qrModeUsed": "dynamic_upi",
+      "paymentStatus": "Paid via UPI",
+      "paidAt": "2026-12-03T17:02:38.272Z",
+      "createdAt": "2026-12-03T17:02:38.272Z"
+    },
+    {
+      "id": "bill-1796317356558",
+      "billNo": "BSV-2026-103",
+      "billType": "Retail Bill",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "init-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 5,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "init-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 3,
+          "unit": "Kg",
+          "rate": 35
+        }
+      ],
+      "subtotal": 305,
+      "discount": 0,
+      "transport": 0,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 305,
+      "upiUri": "upi://pay?pa=bhoomishakti%40ybl&pn=Bhoomi%20Shakti%20Farm&am=305.00&tn=BSV-2026-103%20Suresh%20Fresh%20Mart&cu=INR",
+      "qrModeUsed": "dynamic_upi",
+      "paymentStatus": "Khata Credit",
+      "createdAt": "2026-12-03T17:02:36.558Z"
+    },
+    {
+      "id": "bill-seed-1",
+      "billNo": "BSV-2026-101",
+      "billType": "Farm Direct Sale",
+      "customerName": "Suresh Fresh Mart",
+      "customerPhone": "98801-55442",
+      "items": [
+        {
+          "id": "li-1",
+          "item": "Tomato (Hybrid A-Grade)",
+          "quantity": 25,
+          "unit": "Kg",
+          "rate": 40
+        },
+        {
+          "id": "li-2",
+          "item": "Onion (Bellary Red)",
+          "quantity": 10,
+          "unit": "Kg",
+          "rate": 38
+        }
+      ],
+      "subtotal": 1380,
+      "discount": 0,
+      "transport": 50,
+      "gstPct": 0,
+      "gstAmount": 0,
+      "grandTotal": 1430,
+      "upiUri": "upi://pay?pa=bhoomishakti@ybl&pn=Bhoomi%20Shakti%20Farm&am=1430&tn=BSV-2026-101&cu=INR",
+      "qrModeUsed": "dynamic_upi",
+      "paymentStatus": "Paid via UPI",
+      "paidAt": "2026-12-03T15:39:56.435Z",
+      "createdAt": "2026-12-03T14:39:56.435Z"
+    }
+  ],
+  "harvestReminders": [
+    {
+      "id": "harv-1796318532147",
+      "crop": "Tomato",
+      "maturityDays": 65,
+      "plotName": "Plot B — East Drip Block",
+      "areaAcres": 2,
+      "location": "Kolar / Bangarapet",
+      "sowingDate": "2026-12-03",
+      "harvestDate": "2027-02-05",
+      "notifyTime": "06:00",
+      "cadence": "three_days_before",
+      "channelBrowserPush": true,
+      "channelVoiceAlert": true,
+      "channelInAppBell": true,
+      "status": "scheduled",
+      "createdAt": "2026-12-03T17:22:12.147Z"
+    },
+    {
+      "id": "harv-seed-1",
+      "crop": "Tomato",
+      "maturityDays": 65,
+      "plotName": "Plot A — Drip Block 1",
+      "areaAcres": 1.5,
+      "location": "Bangarapet, Kolar",
+      "sowingDate": "2026-10-01",
+      "harvestDate": "2026-12-05",
+      "notifyTime": "06:00",
+      "cadence": "one_day_before",
+      "channelBrowserPush": true,
+      "channelVoiceAlert": true,
+      "channelInAppBell": true,
+      "status": "scheduled",
+      "createdAt": "2026-12-03T16:39:56.435Z"
+    }
+  ],
+  "ledger": {
+    "openingCash": 0,
+    "gallaEntries": [
+      {
+        "kind": "cash_in",
+        "title": "UPI Bill BSV-2026-110 (2 items)",
+        "partyName": "Suresh Fresh Mart",
+        "amount": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "galla-1796318410132-fs2",
+        "createdAt": "2026-12-03T17:20:10.132Z"
+      },
+      {
+        "kind": "cash_in",
+        "title": "UPI Bill BSV-2026-108 (2 items)",
+        "partyName": "Suresh Fresh Mart",
+        "amount": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "galla-1796318407906-n9r",
+        "createdAt": "2026-12-03T17:20:07.906Z"
+      },
+      {
+        "kind": "cash_out",
+        "title": "Tomato.",
+        "partyName": "Puneet.",
+        "amount": 1500,
+        "marketLocation": "Kolar / Bangarapet",
+        "notes": "Logged in Galla Cashbook",
+        "id": "galla-1796317542907-ufw",
+        "createdAt": "2026-12-03T17:05:42.907Z"
+      },
+      {
+        "kind": "cash_in",
+        "title": "UPI Bill BSV-2026-105 (2 items)",
+        "partyName": "ganesh",
+        "amount": 455,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "galla-1796317404338-kkl",
+        "createdAt": "2026-12-03T17:03:24.338Z"
+      },
+      {
+        "kind": "cash_in",
+        "title": "UPI Bill BSV-2026-104 (2 items)",
+        "partyName": "Suresh Fresh Mart",
+        "amount": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "galla-1796317358273-vhb",
+        "createdAt": "2026-12-03T17:02:38.273Z"
+      },
+      {
+        "id": "galla-seed-1",
+        "kind": "cash_in",
+        "title": "Tomato Auction Net Receipt (Lot #14)",
+        "partyName": "Sri Venkateswara Traders",
+        "amount": 9436,
+        "marketLocation": "Kolar APMC",
+        "notes": "Direct cash + UPI receipt",
+        "createdAt": "2026-12-03T14:53:12.160Z"
+      },
+      {
+        "id": "galla-seed-2",
+        "kind": "expense",
+        "category": "Diesel",
+        "title": "Tempo Transport & Diesel",
+        "partyName": "Kolar Transport",
+        "amount": 850,
+        "marketLocation": "Bangarapet",
+        "notes": "Category: Diesel",
+        "createdAt": "2026-12-03T12:53:12.160Z"
+      },
+      {
+        "id": "galla-seed-3",
+        "kind": "expense",
+        "category": "Fertilizer",
+        "title": "NPK Fertilizer & Neem Oil",
+        "partyName": "Agri Input Kendra",
+        "amount": 1200,
+        "marketLocation": "Bangarapet",
+        "notes": "Category: Fertilizer",
+        "createdAt": "2026-12-03T10:53:12.160Z"
+      }
+    ],
+    "khataAccounts": [
+      {
+        "partyName": "Suresh Fresh Mart",
+        "roleTag": "Retailer",
+        "phone": "98801-55442",
+        "phoneOrVillage": "Kolar / Bangarapet, Karnataka",
+        "direction": "get",
+        "balance": 1220,
+        "lastNote": "Bill BSV-2026-109: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+        "id": "khata-1796317356559-ifv",
+        "transactions": [
+          {
+            "id": "tx-1796318409234",
+            "type": "credit_added",
+            "amount": 305,
+            "note": "Bill BSV-2026-109: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+            "date": "2026-12-03T17:20:09.233Z"
+          },
+          {
+            "id": "tx-1796318406174",
+            "type": "credit_added",
+            "amount": 305,
+            "note": "Bill BSV-2026-107: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+            "date": "2026-12-03T17:20:06.173Z"
+          },
+          {
+            "id": "tx-1796317459697",
+            "type": "credit_added",
+            "amount": 305,
+            "note": "Bill BSV-2026-106: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+            "date": "2026-12-03T17:04:19.697Z"
+          },
+          {
+            "id": "tx-1796317356559",
+            "type": "credit_added",
+            "amount": 305,
+            "note": "Bill BSV-2026-103: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+            "date": "2026-12-03T17:02:36.559Z"
+          }
+        ],
+        "updatedAt": "2026-12-03T17:20:09.233Z"
+      },
+      {
+        "id": "khata-seed-1",
+        "partyName": "Ramesh Gowda",
+        "roleTag": "Retailer",
+        "phone": "98450-11223",
+        "phoneOrVillage": "Bangarapet Market",
+        "direction": "get",
+        "balance": 2400,
+        "lastNote": "15 crates Tomato balance due Friday",
+        "transactions": [
+          {
+            "id": "tx-r1",
+            "type": "credit_added",
+            "amount": 6300,
+            "note": "15 crates Hybrid Tomato @ ₹420",
+            "date": "2026-12-02T04:53:12.160Z"
+          },
+          {
+            "id": "tx-r2",
+            "type": "payment_settled",
+            "amount": 3900,
+            "note": "Part UPI payment received",
+            "date": "2026-12-03T04:53:12.160Z"
+          }
+        ],
+        "updatedAt": "2026-12-03T04:53:12.160Z"
+      },
+      {
+        "id": "khata-seed-2",
+        "partyName": "Ravi Wholesale Traders",
+        "roleTag": "Buyer",
+        "phone": "99001-44556",
+        "phoneOrVillage": "Kolar APMC Yard",
+        "direction": "get",
+        "balance": 6300,
+        "lastNote": "Sorted Hybrid Tomato Lot #11",
+        "transactions": [
+          {
+            "id": "tx-v1",
+            "type": "credit_added",
+            "amount": 6300,
+            "note": "Lot #11 auction settlement pending",
+            "date": "2026-12-02T22:53:12.160Z"
+          }
+        ],
+        "updatedAt": "2026-12-02T22:53:12.160Z"
+      },
+      {
+        "id": "khata-seed-3",
+        "partyName": "Lakshmi Agro Inputs",
+        "roleTag": "Mandi Agent",
+        "phone": "97412-88771",
+        "phoneOrVillage": "Chikkaballapur Road",
+        "direction": "give",
+        "balance": 1850,
+        "lastNote": "Drip lateral pipe & micronutrient kit",
+        "transactions": [
+          {
+            "id": "tx-l1",
+            "type": "credit_added",
+            "amount": 1850,
+            "note": "Drip pipe & micronutrient credit bill",
+            "date": "2026-12-02T12:53:12.160Z"
+          }
+        ],
+        "updatedAt": "2026-12-02T12:53:12.160Z"
+      }
+    ],
+    "rateBook": [
+      {
+        "id": "rb-1",
+        "crop": "Tomato (Hybrid A-Grade)",
+        "unit": "Kg",
+        "buyRate": 29,
+        "sellRate": 42,
+        "stockQty": 12,
+        "marketNote": "Kolar APMC / Local",
+        "updatedAt": "2026-12-03T16:53:12.160Z"
+      },
+      {
+        "id": "rb-2",
+        "crop": "Onion (Bellary Red)",
+        "unit": "Kg",
+        "buyRate": 31,
+        "sellRate": 45,
+        "stockQty": 140,
+        "marketNote": "Yeshwanthpur Wholesale",
+        "updatedAt": "2026-12-03T16:53:12.160Z"
+      },
+      {
+        "id": "rb-3",
+        "crop": "Green Chilli (G4)",
+        "unit": "Kg",
+        "buyRate": 50,
+        "sellRate": 70,
+        "stockQty": 11,
+        "marketNote": "Kolar / Koyambedu",
+        "updatedAt": "2026-12-03T16:53:12.160Z"
+      },
+      {
+        "id": "rb-4",
+        "crop": "Banana (Yelakki / Nendran)",
+        "unit": "Crate (25kg)",
+        "buyRate": 1180,
+        "sellRate": 1550,
+        "stockQty": 18,
+        "marketNote": "Mysuru / Ernakulam",
+        "updatedAt": "2026-12-03T16:53:12.160Z"
+      }
+    ],
+    "activityDiary": [
+      {
+        "id": "act-seed-1",
+        "activityType": "Spraying",
+        "cropOrPlot": "Tomato — Plot A (1.5 Acre)",
+        "cost": 450,
+        "notes": "Neem Oil 1500 PPM foliar preventive spray completed at 7:15 AM.",
+        "locationName": "Kolar / Bangarapet",
+        "weatherTag": "26°C · Clear Sky · Safe to Spray",
+        "createdAt": "2026-12-03T11:53:12.160Z"
+      },
+      {
+        "id": "act-seed-2",
+        "activityType": "Harvest",
+        "cropOrPlot": "Tomato — Plot A & B",
+        "cost": 600,
+        "notes": "Picked 16 crates grade-A firm tomatoes for Kolar APMC morning auction.",
+        "locationName": "Kolar / Bangarapet",
+        "weatherTag": "27°C · Partly Cloudy · Safe to Spray",
+        "createdAt": "2026-12-02T16:53:12.160Z"
+      }
+    ],
+    "records": [
+      {
+        "type": "Galla",
+        "cropOrItem": "UPI Bill BSV-2026-110 (2 items)",
+        "partyName": "Suresh Fresh Mart",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 305,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 305,
+        "commissionAmount": 0,
+        "netPayable": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "rec-1796318410132-zmsj",
+        "createdAt": "2026-12-03T17:20:10.132Z"
+      },
+      {
+        "type": "Khata",
+        "cropOrItem": "Jama: Bill BSV-2026-109: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+        "partyName": "Suresh Fresh Mart",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 305,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 305,
+        "commissionAmount": 0,
+        "netPayable": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Party Khata (To Collect)",
+        "id": "rec-1796318409233-t0eb",
+        "createdAt": "2026-12-03T17:20:09.233Z"
+      },
+      {
+        "type": "Galla",
+        "cropOrItem": "UPI Bill BSV-2026-108 (2 items)",
+        "partyName": "Suresh Fresh Mart",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 305,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 305,
+        "commissionAmount": 0,
+        "netPayable": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "rec-1796318407906-k87w",
+        "createdAt": "2026-12-03T17:20:07.906Z"
+      },
+      {
+        "type": "Khata",
+        "cropOrItem": "Jama: Bill BSV-2026-107: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+        "partyName": "Suresh Fresh Mart",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 305,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 305,
+        "commissionAmount": 0,
+        "netPayable": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Party Khata (To Collect)",
+        "id": "rec-1796318406173-atdw",
+        "createdAt": "2026-12-03T17:20:06.173Z"
+      },
+      {
+        "type": "Galla",
+        "cropOrItem": "Tomato.",
+        "partyName": "Puneet.",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 1500,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 1500,
+        "commissionAmount": 0,
+        "netPayable": 1500,
+        "marketLocation": "Kolar / Bangarapet",
+        "notes": "Logged in Galla Cashbook",
+        "id": "rec-1796317542907-1ma1",
+        "createdAt": "2026-12-03T17:05:42.907Z"
+      },
+      {
+        "type": "Khata",
+        "cropOrItem": "Jama: Bill BSV-2026-106: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+        "partyName": "Suresh Fresh Mart",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 305,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 305,
+        "commissionAmount": 0,
+        "netPayable": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Party Khata (To Collect)",
+        "id": "rec-1796317459697-z5d9",
+        "createdAt": "2026-12-03T17:04:19.697Z"
+      },
+      {
+        "type": "Galla",
+        "cropOrItem": "UPI Bill BSV-2026-105 (2 items)",
+        "partyName": "ganesh",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 455,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 455,
+        "commissionAmount": 0,
+        "netPayable": 455,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "rec-1796317404338-2d5j",
+        "createdAt": "2026-12-03T17:03:24.338Z"
+      },
+      {
+        "type": "Galla",
+        "cropOrItem": "UPI Bill BSV-2026-104 (2 items)",
+        "partyName": "Suresh Fresh Mart",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 305,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 305,
+        "commissionAmount": 0,
+        "netPayable": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Paid via PhonePe/UPI (bhoomishakti@ybl)",
+        "id": "rec-1796317358273-iod8",
+        "createdAt": "2026-12-03T17:02:38.273Z"
+      },
+      {
+        "type": "Khata",
+        "cropOrItem": "Jama: Bill BSV-2026-103: Tomato (Hybrid A-Grade), Onion (Bellary Red)",
+        "partyName": "Suresh Fresh Mart",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 305,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 305,
+        "commissionAmount": 0,
+        "netPayable": 305,
+        "marketLocation": "Kolar / Bangarapet, Karnataka",
+        "notes": "Party Khata (To Collect)",
+        "id": "rec-1796317356559-y6wl",
+        "createdAt": "2026-12-03T17:02:36.559Z"
+      },
+      {
+        "id": "seed-patti-1",
+        "type": "Patti",
+        "cropOrItem": "Tomato (Hybrid A-Grade)",
+        "partyName": "Sri Venkateswara Traders",
+        "quantity": 350,
+        "unit": "Kg",
+        "rate": 28.8,
+        "commissionPct": 5,
+        "hamaliDeduction": 140,
+        "grossAmount": 10080,
+        "commissionAmount": 504,
+        "netPayable": 9436,
+        "marketLocation": "Kolar APMC",
+        "notes": "Morning auction lot #14, settled.",
+        "createdAt": "2026-12-03T14:53:12.160Z"
+      },
+      {
+        "id": "seed-exp-1",
+        "type": "Expense",
+        "cropOrItem": "NPK 19:19:19 & Neem Oil Spray",
+        "partyName": "Bangarapet Agri Kendra",
+        "quantity": 1,
+        "unit": "Unit",
+        "rate": 1200,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 1200,
+        "commissionAmount": 0,
+        "netPayable": 1200,
+        "marketLocation": "Bangarapet",
+        "notes": "Category: Fertilizer",
+        "createdAt": "2026-12-03T11:53:12.160Z"
+      },
+      {
+        "id": "seed-khata-1",
+        "type": "Khata",
+        "cropOrItem": "15 Crates Tomato Credit",
+        "partyName": "Ramesh Gowda",
+        "quantity": 15,
+        "unit": "Crate",
+        "rate": 420,
+        "commissionPct": 0,
+        "hamaliDeduction": 0,
+        "grossAmount": 6300,
+        "commissionAmount": 0,
+        "netPayable": 2400,
+        "marketLocation": "Kolar APMC",
+        "notes": "Balance due Friday settlement.",
+        "createdAt": "2026-12-03T04:53:12.160Z"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-03T17:22:12.155Z"
+}
